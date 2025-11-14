@@ -1,0 +1,23 @@
+# Terraform
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Datadog config (no secrets)
+datadog-api-key.txt
+*.log
+
+# Keys
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+
+# OS / editor files
+.DS_Store
